@@ -1,5 +1,8 @@
 # uniqueoren Growth Ops
 
+**[From Scroll to Stay · UX research case study (עברית)](from-scroll-to-stay/README.md)**  
+Where should a short clip take someone who wants to watch the rest of the lesson?
+
 A lightweight analytics workflow for connecting creative performance to a simple conversion funnel for a tattoo / illustration page.
 
 ## Why I built it
