@@ -6,7 +6,7 @@ You just watched a short clip. A volunteer wrote “Can anyone help today?” in
 
 **What would you tap next?** Expand the options below. This GitHub walkthrough uses a fictional lesson and needs no account.
 
-![Three entry points to Asking for help in a group chat](assets/routes.png)
+![Three entry points to Asking for help in a group chat](assets/routes-en-v2.png)
 
 ## A · Sign up first
 

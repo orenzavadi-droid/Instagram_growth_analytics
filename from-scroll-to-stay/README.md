@@ -1,4 +1,4 @@
-![From Scroll to Stay — Where’s the rest of the story?](assets/cover.png)
+![From Scroll to Stay — Where’s the rest of the story?](assets/cover-en-v2.png)
 
 # From Scroll to Stay
 
@@ -18,7 +18,7 @@ That changed the question for me. **Where in the lesson should viewers land?**
 
 ## Three ways to get there
 
-![A asks viewers to sign up. B opens the lesson at the end of the clip. C offers three short clips.](assets/routes.png)
+![A asks viewers to sign up. B opens the lesson at the end of the clip. C offers three short clips.](assets/routes-en-v2.png)
 
 I built three paths and counted the fewest taps from the landing page to the second message. Sign-up took three taps. Both other paths took one. The difference was where that tap landed.
 
