@@ -1,23 +1,23 @@
 <!doctype html>
-<html lang="he" dir="rtl">
+<html lang="en" dir="ltr">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>מהרילס לשיעור הראשון | From Scroll to Stay</title>
+<title>From Scroll to Stay | UX research</title>
 <style>
 *{box-sizing:border-box}
 :root{--ink:#172a2c;--sea:#00695e;--line:#d8e0db;--cream:#f7f6ef}
-body{margin:0;font:16px/1.52 'Noto Sans Hebrew',Arial,sans-serif;background:var(--cream);color:var(--ink)}
+body{margin:0;font:16px/1.52 Inter,Arial,sans-serif;background:var(--cream);color:var(--ink)}
 main{max-width:970px;margin:auto;padding:34px 25px}
 header,.row,.brand,.tag,.play,footer{display:flex;align-items:center;justify-content:space-between;gap:10px}
 header{padding-bottom:20px;border-bottom:1px solid #c2cec6}
 .en{font:bold 13px Inter,Arial,sans-serif;letter-spacing:1.3px;direction:ltr}
-.layout{display:grid;grid-template-columns:1fr minmax(350px,400px);gap:7%;align-items:center;margin:32px auto}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(350px,400px);gap:5%;align-items:center;margin:32px auto}
 h1,h2,h3,p{margin:0}h1{font-size:clamp(30px,4vw,44px);line-height:1.2;letter-spacing:-1px;margin:16px 0}h2{font-size:25px;line-height:1.25;margin:8px 0 12px;letter-spacing:-.45px}
 h3{font-size:18px;line-height:1.35}p{margin:6px 0 14px}
 button{font:inherit;font-weight:700;cursor:pointer;background:none;color:inherit;border:0;border-radius:13px;padding:11px 14px}
 button:hover{filter:brightness(.95);background-color:#e0eee9}button:focus-visible{outline:3px solid #ce531b;outline-offset:3px}
 nav{display:grid;gap:8px;margin:23px 0 15px}
-nav button,.option{display:flex;align-items:center;gap:12px;width:100%;text-align:right;border:1px solid #cad6cf;background:white}
+nav button,.option{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:1px solid #cad6cf;background:white}
 nav button[aria-pressed=true]{background:#123f39;color:#fff;border-color:#123f39}
 nav i,.num{background:#d5f2bd;color:#153c34;border-radius:10px;padding:6px 10px;font:bold 15px Inter,Arial,sans-serif}
 #phone{background:white;border:1px solid #d7e0da;border-radius:26px;box-shadow:0 15px 36px #15342c0c;overflow:hidden}
@@ -39,31 +39,31 @@ small,.small,footer{font-size:13px;color:#516763} .caps{font-weight:bold;color:v
 .track{height:4px;background:#ffffff49;border-radius:3px;flex:1}.track i{display:block;height:4px;background:#ffb18c;border-radius:3px;position:relative}.track i:after{content:"";position:absolute;background:#ffb18c;width:10px;height:10px;border-radius:50%;right:0;top:-3px}
 footer{padding:4px 20px 13px} footer button{font-size:13px;padding:6px;color:#516763}
 .option{font-weight:400;padding:13px;margin:10px 0;line-height:1.4}.option strong{display:block;font-size:16px;margin-bottom:4px}.option .num{flex-shrink:0}
-.notice{border-right:3px solid #db794c;background:#fcf2e9;padding:13px 15px;margin:14px 0;font-size:15px}
+.notice{border-left:3px solid #db794c;background:#fcf2e9;padding:13px 15px;margin:14px 0;font-size:15px}
 .accent{background:#e7f2e6;padding:13px;border-radius:13px;margin:15px 0}
 #hint{font-size:15px;min-height:3em}#status{margin-top:10px}
 [hidden]{display:none!important}
-body.single main{max-width:438px;padding:14px}
+body.single main{max-width:438px;padding:14px}body.single .layout{margin:0}
 body.single .layout{display:block;margin:0}
 body.single header,body.single aside{display:none}
-@media(max-width:760px){main{max-width:470px;padding:14px}header{padding:8px 0 15px}.layout{display:flex;flex-direction:column;gap:12px;margin:12px 0}aside,#phone{width:100%}aside h1,aside .caps,aside>p,#hint{display:none}nav{margin:0;display:flex;gap:5px}nav button{flex:1;justify-content:center;padding:8px 2px;gap:4px;font-size:13px}nav i{font-size:12px;padding:4px 6px}.en{font-size:10px;letter-spacing:.5px}#screen{padding:16px 16px 4px}.brand{margin:0 16px}h2{font-size:23px}footer{padding:6px 14px 12px}}
-@media(max-width:360px){main{padding:8px}nav button{font-size:12px}.msg{font-size:15px}header{flex-wrap:wrap}.brand{margin:0 13px}}
+@media(max-width:760px){main{max-width:470px;padding:14px}header{padding:8px 0 15px}.layout{display:flex;flex-direction:column;gap:12px;margin:12px 0}aside,#phone{width:100%}aside h1,aside .caps,aside>p,#hint{display:none}nav{margin:0;display:flex;gap:5px}nav button{flex:1;justify-content:center;padding:8px 2px;gap:4px;font-size:13px}nav i{font-size:12px;padding:4px 6px}.en{font-size:10px;letter-spacing:.15px}#screen{padding:16px 16px 4px}.brand{margin:0 16px}h2{font-size:23px}footer{padding:6px 14px 12px}}
+@media(max-width:380px){main{padding:8px}nav button{font-size:12px}.msg{font-size:15px}header{flex-wrap:wrap}.brand{margin:0 13px}.brand small{max-width:100px;text-align:right}.en{display:none}footer{font-size:11px}.word{font-size:16px}}
 </style>
 <main>
-<header><b>מהרילס לשיעור הראשון</b><span class="en">FROM SCROLL TO STAY &nbsp; / &nbsp; OREN ZAVADI</span></header>
+<header><b>From Scroll to Stay</b><span class="en">UX RESEARCH &nbsp; / &nbsp; OREN ZAVADI</span></header>
 <div class="layout">
 <aside>
-<div class="caps">אבטיפוס · שלושה מסלולים</div>
-<h1>ראיתי חצי דקה.<br>איפה ההמשך?</h1>
-<p>בסרטון קצר מישהו ביקש עזרה בקבוצה ולא קיבל מענה. עכשיו בא לי לראות מה הוא כתב בפעם השנייה.</p>
-<nav aria-label="מסלול"><button data-v="A"><i>A</i>הרשמה</button><button data-v="B"><i>B</i>שיעור מלא</button><button data-v="C"><i>C</i>עוד קטעים</button></nav>
+<div class="caps">Interactive prototype · Three paths</div>
+<h1>Where’s the rest<br>of the story?</h1>
+<p>A volunteer asked for help in a group chat. Fourteen people read the message. Nobody replied. You’ve seen the clip. Now you want to know what the volunteer wrote next.</p>
+<nav aria-label="Choose a path"><button data-v="A"><i>A</i>Sign up</button><button data-v="B"><i>B</i>Lesson</button><button data-v="C"><i>C</i>Clips</button></nav>
 <div id="hint"></div>
 <div class="small" id="status"></div>
 </aside>
-<section id="phone" aria-label="הדמיית מסך בטלפון">
-<div class="brand"><span class="word"><i class="dot"></i>בגובה העיניים</span><small>סדרת שיחות קצרות</small></div>
+<section id="phone" aria-label="Mobile preview">
+<div class="brand"><span class="word"><i class="dot"></i>Open Circle</span><small>Everyday conversations</small></div>
 <div id="screen" tabindex="-1" aria-live="polite"></div>
-<footer><span>הדמיה בלבד · אין איסוף פרטים</span><button data-do="reset">איפוס</button></footer>
+<footer><span>Demo only · No data collected</span><button data-do="reset">Reset</button></footer>
 </section>
 </div>
 </main>
@@ -76,30 +76,30 @@ const single=query.get('mode')==='pilot';
 document.body.classList.toggle('single',single);
 let version=['A','B','C'].includes(query.get('v'))?query.get('v'):'B';
 let path=[],registered=false,taps=0;
-const hints={A:'לפני הצפייה מופיעה הרשמה מדומה. בדקו מה מובן על השיעור לפני שממשיכים.',B:'העמוד מציע להמשיך מהשנייה שבה הסתיים הקטע או לצפות מההתחלה.',C:'שלושה קטעים לבחירה. אחד מהם מוביל ישירות להמשך של אותה שיחה.'};
+const hints={A:'Viewers see a free sign-up screen before the lesson. No account is created.',B:'Viewers can pick up where the clip ended or start the full lesson from the beginning.',C:'One of the three short clips picks up the same conversation.'};
 const btn=(to,label,cls='primary')=>'<button class="'+cls+'" data-do="'+to+'">'+label+'</button>';
-const cover=(start=false)=>'<div class="cover"><div class="tag"><span>איך מבקשים עזרה בקבוצה?</span><b dir="ltr">04 / 08</b></div><div class="msg">מישהו יכול לעזור לי היום?</div><div class="msg left">'+(start?'איך פותחים שיחה?':'נקרא על ידי 14 · אין תשובה')+'</div><div class="time"><span>'+(start?'00:00':'06:30')+'</span><div class="track"><i style="width:'+(start?0:21.67)+'%"></i></div><span>30:00</span></div></div>';
-const title='<span class="caps">פרק 4 · 30 דקות</span><h2>איך מבקשים עזרה בקבוצה?</h2>';
+const cover=(start=false)=>'<div class="cover"><div class="tag"><span>Asking for help in a group chat</span><b dir="ltr">04 / 08</b></div><div class="msg">Can anyone help today?</div><div class="msg left">'+(start?'Starting a conversation':'Seen by 14 · No replies')+'</div><div class="time"><span>'+(start?'00:00':'06:30')+'</span><div class="track"><i style="width:'+(start?0:21.67)+'%"></i></div><span>30:00</span></div></div>';
+const title='<span class="caps">Lesson 4 · 30 min</span><h2>Asking for help in a group chat</h2>';
 function lesson(){
- return cover() + title + '<p>מה השתנה כששלחנו את אותה בקשה בניסוח אחר?</p>'+btn('next','להמשך מ־<bdi>06:30</bdi> &nbsp; ◀')+btn('start','לצפייה מההתחלה','link center')
+ return cover() + title + '<p>What happened when Sam rephrased the request?</p>'+btn('next','▶ &nbsp; Continue from 06:30')+btn('start','Start from the beginning','link center')
 }
 function render(){
  const current=path[path.length-1];
  const pages={
- A:cover()+title+'<p>כדי לצפות בשיעור יש להצטרף לסדרה. ההרשמה בחינם.</p>'+btn('register','להרשמה')+'<small class="center">בהדגמה אין צורך להזין פרטים.</small>',
- register:'<span class="caps">הצטרפות לסדרה</span><h2>הרשמה בחינם</h2><div class="notice">זוהי הדמיה. לא ייפתח חשבון ולא יישלח מייל.</div>'+btn('lesson','אישור הרשמה והמשך'),
+ A:cover()+title+'<p>Join the series for free to watch this lesson.</p>'+btn('register','Sign up for free')+'<small class="center">No details needed for this demo.</small>',
+ register:'<span class="caps">Join the series</span><h2>Free sign-up</h2><div class="notice">This demo won’t create an account or send an email.</div>'+btn('lesson','Confirm and continue'),
  B:lesson(), lesson:lesson(),
- C:'<span class="caps">מתוך השיעור · 3 קטעים</span><h2>איך מבקשים עזרה בקבוצה?</h2><p>בחרו קטע קצר לצפייה.</p>'+
- btn('repeat','<span class="num">01</span><span><strong>למה אף אחד לא ענה?</strong><small>30 שניות · הקטע שכבר ראיתם</small></span>','option')+
- btn('next','<span class="num">02</span><span><strong>הניסוח שקיבל תשובה</strong><small>45 שניות · ההמשך הישיר</small></span>','option')+
- btn('other','<span class="num">03</span><span><strong>מה עושים כשאומרים לנו לא?</strong><small>דקה · דוגמה נוספת</small></span>','option')+btn('lesson','לכל השיעור · 30 דקות','link center'),
- next:'<div class="cover"><div class="tag"><span>הניסוח שקיבל תשובה</span><b>06:30</b></div><div class="msg">נועה, תוכלי לעזור לי לסדר את הכיסאות היום בארבע?</div><div class="msg left">כן, אגיע ברבע לארבע!</div><div class="time"><span>06:30</span><div class="track"><i style="width:21.67%"></i></div><span>30:00</span></div></div><span class="caps">'+(version==='C'&&path[path.length-2]==='C'?'קטע 2 · מתוך פרק 4':'השיעור המלא · פרק 4')+'</span><h2>מה השתנה בהודעה?</h2><p>הפעם יש נמען, משימה ברורה ושעה. לנועה קל להבין מה מבקשים ממנה ולהחליט אם היא פנויה.</p><p class="small">סוף קטע ההדגמה · הדוגמה בדיונית</p>'+btn('start','לתחילת השיעור','outline'),
- start:cover(true)+'<h2>איך פותחים שיחה?</h2><p>בפרק הזה נבחן שלוש הודעות בקבוצת מתנדבים וננסה להבין מה הופך בקשה לכללית או לממוקדת.</p>'+btn('next','לדוגמה ב־<bdi>06:30</bdi>'),
- repeat:cover()+'<h2>למה אף אחד לא ענה?</h2><p>ההודעה הגיעה לכולם. למי היא הייתה מיועדת?</p>'+btn('next','לקטע הבא'),
- other:'<span class="caps">קטע 3 · דקה</span><h2>מה עושים כשאומרים לנו לא?</h2><p>״תודה שענית. יש זמן אחר שיכול להתאים לך?״</p>'+btn('lesson','לשיעור המלא')};
- $('#screen').innerHTML=pages[current]+(path.length>1?btn('back','חזרה','link center'):'');
+ C:'<span class="caps">From this lesson · 3 clips</span><h2>Asking for help in a group chat</h2><p>Choose a short clip.</p>'+
+ btn('repeat','<span class="num">01</span><span><strong>Why did nobody reply?</strong><small>30 sec · Already watched</small></span>','option')+
+ btn('next','<span class="num">02</span><span><strong>The message that worked</strong><small>45 sec · Up next</small></span>','option')+
+ btn('other','<span class="num">03</span><span><strong>What if they say no?</strong><small>1 min · Another example</small></span>','option')+btn('lesson','Full lesson · 30 min','link center'),
+ next:'<div class="cover"><div class="tag"><span>The message that worked</span><b>06:30</b></div><div class="msg">Maya, could you help me set up the chairs at four today?</div><div class="msg left">Sure, I’ll be there at 3:45!</div><div class="time"><span>06:30</span><div class="track"><i style="width:21.67%"></i></div><span>30:00</span></div></div><span class="caps">'+(version==='C'&&path[path.length-2]==='C'?'Clip 2 · Lesson 4':'Full lesson · Lesson 4')+'</span><h2>What changed?</h2><p>This time Sam named a person, a task and a time. Maya can tell what Sam needs and decide if she’s free.</p><p class="small">End of preview · Fictional example</p>'+btn('start','Start from the beginning','outline'),
+ start:cover(true)+'<h2>Starting a conversation</h2><p>We’ll look at three messages in a volunteer group chat and see how a general request becomes a personal invitation.</p>'+btn('next','Jump to the example at 06:30'),
+ repeat:cover()+'<h2>Why did nobody reply?</h2><p>Everyone saw the message. Who was it meant for?</p>'+btn('next','Next clip'),
+ other:'<span class="caps">Clip 3 · 1 min</span><h2>What if they say no?</h2><p>“Thanks for letting me know. Would another time work for you?”</p>'+btn('lesson','View full lesson')};
+ $('#screen').innerHTML=pages[current]+(path.length>1?btn('back','Back','link center'):'');
  $('#hint').textContent=hints[version];
- $('#status').textContent='לחיצות במסלול הנוכחי · '+taps+(registered?'  |  ההרשמה הודגמה':'');
+ $('#status').textContent='Taps on this path · '+taps+(registered?'  |  Sign-up simulated':'');
  document.querySelectorAll('[data-v]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.v===version)));
  $('#screen').focus({preventScroll:true});window.scrollTo(0,0);
 }

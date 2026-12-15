@@ -1,41 +1,45 @@
-![From Scroll to Stay — ראיתי חצי דקה. איפה ההמשך? מחקר UX של אורן זבדי](assets/cover.png)
+![From Scroll to Stay — Where’s the rest of the story?](assets/cover.png)
 
-<div dir="rtl" align="right">
+# From Scroll to Stay
 
-<h1>מהרילס לשיעור הראשון</h1>
+**Oren Zavadi · Independent UX research case study · 1 min read**
 
-<p><b>אורן זבדי</b> · פרויקט עצמאי במחקר חוויית משתמש · קריאה של דקה</p>
+You watch a 30-second clip about a group chat. Someone asks for help. Fourteen people read the message. Nobody replies. A second message gets an answer.
 
-<p>ראיתם סרטון על מישהו שביקש עזרה בקבוצה. כולם קראו, אף אחד לא ענה. מעניין אתכם מה הוא כתב בפעם השנייה. לחצתם על הקישור בפרופיל. <b>מה הייתם מצפים לראות עכשיו?</b></p>
+You tap the link in the creator’s bio to see what they wrote. **Where should that link take you?**
 
-<p>מניהול עמוד האינסטגרם שלי למדתי כמה קל לספור כניסות לפרופיל וכמה קשה לדעת מה אנשים חיפשו שם. הפעם בחרתי לבחון את הרגע שאחרי הלחיצה באתר למידה.</p>
+Running my own Instagram page made me curious about what a profile visit leaves out. I could count taps, but I couldn’t tell what someone expected to see next. I explored that question for a learning platform.
 
-<h2>מה הפריע לצופים?</h2>
-<p>בדקתי ארבעה דיונים פומביים על המעבר מסרטונים קצרים לסרטון המלא. בחלק מהתגובות צופים תיארו חיפוש מתסכל אחר הסרטון המקורי. תגובה אחרת העלתה קושי שקל לפספס גם כשהקישור עובד — למה להתחיל שוב מההתחלה?</p>
+## What viewers wanted
 
-<p><b>מכאן הגיעה ההחלטה להציע שתי נקודות כניסה לאותו שיעור.</b> כפתור ראשי שממשיך מהנקודה שבה הסתיים הקטע, ולצדו אפשרות להתחיל מהתחלה למי שצריך הקשר.</p>
+I reviewed [four public discussions](evidence.md) about moving from YouTube Shorts to longer videos. Some viewers struggled to find the original video. One described a different frustration with a working link. It meant sitting through the same material twice.
 
-<p><a href="evidence.md">לארבעת הדיונים ולדרך שבה השפיעו על העיצוב</a></p>
+That changed the question for me. **Where in the lesson should viewers land?**
 
-<h2>שלוש דרכים להגיע לתשובה</h2>
-</div>
+## Three ways to get there
 
-![מימין לשמאל — הרשמה, שיעור מלא מנקודת ההמשך או בחירה בקטע נוסף. המסכים הם איורים של האבטיפוס.](assets/routes.png)
+![A asks viewers to sign up. B opens the lesson at the end of the clip. C offers three short clips.](assets/routes.png)
 
-<div dir="rtl" align="right">
-<p>בניתי שלושה מסלולים וספרתי את הלחיצות מהכניסה לאתר עד להודעה השנייה. במסלול ההרשמה נדרשו שלוש לחיצות. בשני האחרים הספיקה אחת. <b>אז למה לבחור בשיעור המלא?</b> כי הוא מציג את התשובה בתוך השיעור עצמו. מי שבחר בקטע קצר נוסף עדיין צריך להחליט אם להיכנס לשיעור.</p>
+I built three paths and counted the fewest taps from the landing page to the second message. Sign-up took three taps. Both other paths took one. The difference was where that tap landed.
+
+**I’d pilot B.** It puts the next example inside the full lesson. Viewers who want more context can start from the beginning. C is worth keeping for people who only have time for another short clip.
 
 <details>
-<summary><b>◀ להמשך מ־06:30 · לחצו כדי לראות מה הוא כתב</b></summary>
-<p><b>״נועה, תוכלי לעזור לי לסדר את הכיסאות היום בארבע?״</b></p>
-<p>״כן, אגיע ברבע לארבע!״</p>
-<p>עכשיו יש לבקשה כתובת, משימה ושעה. זה הרגע שאליו הכפתור מוביל. הדוגמה ושם הסדרה בדיוניים.</p>
+<summary><strong>▶ Continue from 06:30 — see the message that got a reply</strong></summary>
+
+> **Sam:** Maya, could you help me set up the chairs at four today?  
+> **Maya:** Sure, I’ll be there at 3:45!
+
+A name, a task and a time give Maya enough information to decide. That’s the moment the button takes you to in this fictional lesson.
+
 </details>
 
-<h2>מה הייתי מציע לצוות?</h2>
-<p><b>להתחיל בשיעור אחד.</b> עורכת התוכן תסמן היכן מסתיים הקטע, והצוות יפתח את השיעור בנקודה הזו. אם אין סימון אמין, הכפתור יציע לצפות בשיעור מהתחלה.</p>
-<p>בבדיקה עם צופים חדשים ארצה לראות אם הם מוצאים את ההמשך בלי עזרה ואם חסר להם ההקשר. אם הם חוזרים אחורה כדי להבין מה קורה, נבדוק התחלה מעט מוקדמת יותר.</p>
-<p><b>מה ידוע כרגע?</b> אלה תובנות מדיונים פומביים ובדיקת המסלולים באבטיפוס. טרם נערכו מפגשי משתמשים או נמדד שינוי בזמן הצפייה.</p>
+## What I’d ask the team to try
 
-<p><a href="walkthrough.md"><b>לנסות את שלושת המסלולים כאן ב־GitHub</b></a> · <a href="pilot.md">מדריך לבדיקת משתמשים</a> · <a href="https://github.com/orenzavadi-droid/Instagram_growth_analytics/raw/refs/heads/main/from-scroll-to-stay/prototype.html">הורדת האבטיפוס לדפדפן</a></p>
-</div>
+Start with one lesson. The editor marks the end of the clip in the original video. The product team uses that timestamp for **Continue from 06:30** and keeps **Start from the beginning** visible. If the timestamp is missing, offer the full lesson from the start.
+
+In the first sessions, watch whether viewers find the next example unaided. If they immediately rewind to understand it, try starting a few seconds earlier.
+
+**Scope.** The findings come from public comments and a prototype walkthrough. User sessions and a watch-time test are still ahead.
+
+[Try all three paths on GitHub](walkthrough.md) · [View the test plan](pilot.md) · [Download the interactive prototype](https://github.com/orenzavadi-droid/Instagram_growth_analytics/raw/refs/heads/main/from-scroll-to-stay/prototype.html)

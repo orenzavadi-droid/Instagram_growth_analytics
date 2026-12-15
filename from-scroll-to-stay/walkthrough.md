@@ -1,28 +1,77 @@
-<div dir="rtl" align="right">
-<p><a href="README.md">חזרה לפרויקט</a></p>
-<h1>נסו את זה בעצמכם</h1>
-<p>בסרטון קצר ראיתם הודעה בקבוצה. ״מישהו יכול לעזור לי היום?״ 14 אנשים קראו אותה. אף אחד לא ענה. נאמר שההודעה הבאה קיבלה תשובה. הגעתם לאתר דרך הקישור בפרופיל.</p>
-<p><b>מה הייתם עושים בכל מסך?</b> פתחו את האפשרויות למטה. זו הדגמה בתוך GitHub, בלי הרשמה ובלי איסוף מידע.</p>
-</div>
+[← Back to the case study](README.md)
 
-![שלוש הכניסות לאותו תוכן](assets/routes.png)
+# Try the three paths
 
-<div dir="rtl" align="right">
-<h2>א · הרשמה בחינם</h2>
-<details><summary>להרשמה</summary>
-<p>הצטרפות לסדרת השיחות ״בגובה העיניים״. אין צורך להזין פרטים בהדגמה.</p>
-<details><summary>אישור הרשמה והמשך</summary>
-<p>פרק 4 · איך מבקשים עזרה בקבוצה?</p>
-<details><summary>להמשך מ־06:30</summary><p>״נועה, תוכלי לעזור לי לסדר את הכיסאות היום בארבע?״</p><p>״כן, אגיע ברבע לארבע!״</p></details>
+You just watched a short clip. A volunteer wrote “Can anyone help today?” in a group chat. Fourteen people saw the message. Nobody replied. You heard the next message got an answer, so you tapped the link in the creator’s profile.
+
+**What would you tap next?** Expand the options below. This GitHub walkthrough uses a fictional lesson and needs no account.
+
+![Three entry points to Asking for help in a group chat](assets/routes.png)
+
+## A · Sign up first
+
+<details>
+<summary>Sign up for free</summary>
+
+Join the conversation series. This demo won’t create an account.
+
+<details>
+<summary>Confirm and continue</summary>
+
+Lesson 4 · Asking for help in a group chat
+
+<details>
+<summary>Continue from 06:30</summary>
+
+> **Sam:** Maya, could you help me set up the chairs at four today?  
+> **Maya:** Sure, I’ll be there at 3:45!
+
 </details>
 </details>
-<h2>ב · השיעור המלא</h2>
-<details><summary>להמשך מ־06:30</summary><p>״נועה, תוכלי לעזור לי לסדר את הכיסאות היום בארבע?״</p><p>״כן, אגיע ברבע לארבע!״</p><p>הגעתם לדוגמה בתוך השיעור המלא.</p></details>
-<details><summary>לצפייה מההתחלה</summary><p>00:00 · בפרק הזה נבחן שלוש הודעות בקבוצת מתנדבים ונראה מה הופך בקשה כללית לפנייה אישית.</p></details>
-<h2>ג · שלושה קטעים</h2>
-<details><summary>למה אף אחד לא ענה? · 30 שניות</summary><p>״מישהו יכול לעזור לי היום?״ חזרתם לקטע שכבר ראיתם.</p></details>
-<details><summary>הניסוח שקיבל תשובה · 45 שניות</summary><p>״נועה, תוכלי לעזור לי לסדר את הכיסאות היום בארבע?״</p><p>״כן, אגיע ברבע לארבע!״</p><p>קיבלתם את התשובה בקטע נפרד. אפשר לעצור כאן.</p></details>
-<details><summary>מה עושים כשאומרים לנו לא? · דקה</summary><p>״תודה שענית. יש זמן אחר שיכול להתאים לך?״ עברתם לדוגמה אחרת.</p></details>
-<hr>
-<p><a href="https://github.com/orenzavadi-droid/Instagram_growth_analytics/raw/refs/heads/main/from-scroll-to-stay/prototype.html">להורדת האבטיפוס המלא</a> · שמרו את הקובץ ופתחו בדפדפן. הוא פועל מקומית ללא התקנה. במקום סרטון וידאו יש מסכי תוכן קצרים שמדמים את נקודות הכניסה לשיעור.</p>
-</div>
+</details>
+
+## B · Full lesson
+
+<details>
+<summary>Continue from 06:30</summary>
+
+> **Sam:** Maya, could you help me set up the chairs at four today?  
+> **Maya:** Sure, I’ll be there at 3:45!
+
+You’re at the next example inside the full lesson.
+
+</details>
+<details>
+<summary>Start from the beginning</summary>
+
+**00:00** · We’ll look at three messages in a volunteer group chat and see how a general request becomes a personal invitation.
+
+</details>
+
+## C · More clips
+
+<details>
+<summary>Why did nobody reply? · 30 sec</summary>
+
+“Can anyone help today?” You’re back at the clip you just watched.
+
+</details>
+<details>
+<summary>The message that worked · 45 sec</summary>
+
+> **Sam:** Maya, could you help me set up the chairs at four today?  
+> **Maya:** Sure, I’ll be there at 3:45!
+
+You’ve seen the answer in a separate clip. You can stop here.
+
+</details>
+<details>
+<summary>What if they say no? · 1 min</summary>
+
+“Thanks for letting me know. Would another time work for you?” You’ve moved on to a new example.
+
+</details>
+
+---
+
+[Download the interactive prototype](https://github.com/orenzavadi-droid/Instagram_growth_analytics/raw/refs/heads/main/from-scroll-to-stay/prototype.html) and open the saved file in a browser. It works offline. Short text previews simulate the lesson at different playback positions.

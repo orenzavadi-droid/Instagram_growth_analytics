@@ -1,29 +1,41 @@
-<div dir="rtl" align="right">
+[← Back to the case study](README.md)
 
-<p><a href="README.md">חזרה לפרויקט</a></p>
+# What got in the way?
 
-<h1>איפה נעלם ההמשך?</h1>
-<p>חיפשתי מקרים שבהם צופים כבר רצו לראות את הסרטון המלא. עניין אותי מה עדיין עלול לעצור אותם.</p>
-<p>זו סקירה ממוקדת של ארבעה שרשורים פומביים באנגלית על YouTube Shorts. בחיפוש אחר ביטויים כמו <bdi>find the full video</bdi> ו־<bdi>watch the whole video</bdi> בחרתי קטעי תגובות שתיארו חוויה אישית. השמטתי הנחיות העלאה, דיווחי הכנסות והערכות של יוצרים לגבי אחוזי המרה. התיאורים הבאים הם תמצית בעברית של קטעים זמינים בתוצאות החיפוש.</p>
+I looked for people who already wanted the full video. What could still stop them from getting there?
 
-<h3>1 · יש עניין בתוכן מסוים</h3>
-<p>באחד הדיונים נכתב שהצופה לפעמים מחפש באופן פעיל את הסרטון הארוך שממנו נלקח הקטע. לכן הגדרתי את המשימה כמציאת ההמשך של אותה דוגמה. צפייה בסרטון אחר היא יעד אחר.</p>
-<p><a href="https://www.reddit.com/r/SmallYoutubers/comments/1n6v9j0/">דיון על קישור סרטון קצר לסרטון המקורי</a></p>
+I searched public Reddit discussions in English using phrases including “find the full video” and “watch the whole video.” I selected four threads about YouTube Shorts with first-person accounts of trying to continue watching. I reviewed excerpts available in search results and left out upload instructions, revenue reports and creator estimates of conversion rates.
 
-<h3>2 · קשה לזהות את היעד</h3>
-<p>צופה ביקש לדעת איך בכלל מגיעים לסרטון השלם. לכן במסך השיעור מופיעים שם הפרק ואותה הודעה שראינו בקטע, כדי שאפשר יהיה לזהות שהגענו למקום הנכון.</p>
-<p><a href="https://www.reddit.com/r/youtube/comments/1dxehfm/">שאלה של צופה על איתור הסרטון המלא</a></p>
+The notes below paraphrase the comments. Each one leads to a design choice.
 
-<h3>3 · קישור זמין יכול להישאר בלתי נראה</h3>
-<p>יוצר תיאר קישור שמופיע על המסך. באותו שרשור צופים דיווחו שהם מתקשים למצוא את התיאור או את הסרטון הראשי ומגיעים לעמוד הערוץ. זו הסיבה שבחרתי בשם פעולה מפורש ובכפתור בולט.</p>
-<p><a href="https://www.reddit.com/r/PartneredYoutube/comments/194afy2/">הפער בין מה שהיוצר מציג לבין מה שהצופה מוצא</a> · <a href="https://support.google.com/youtube/answer/14075157?hl=en">תיאור הקישור בתיעוד של יוטיוב</a></p>
+### 1. The viewer may have a specific video in mind
 
-<h3>4 · לפעמים ההתחלה היא החלק שמפריע</h3>
-<p>אחת התגובות הבחינה בין הסקרנות להמשיך סיפור לבין התסכול מחזרה על קטע מוכר. אותה תגובה גם הסתייגה מסרטון שקוטעים בכוונה כדי לגרור לחיצה. מכאן הרעיון לסיים את הסרטון הקצר בתובנה שימושית ולהציע מעבר ישיר לדוגמה הבאה.</p>
-<p><a href="https://www.reddit.com/r/NewTubers/comments/1il6lv7/">דיון על חזרה על תוכן שכבר נצפה</a></p>
+A viewer sometimes searched for the full video behind a particular clip. That gave me a concrete task for the prototype. Could someone find the next part of the same example? Opening a different video wouldn’t answer that question.
 
-<h2>מה נשאר פתוח?</h2>
-<p>החיפוש התמקד מראש באנשים שרצו להמשיך. הוא מפספס את מי שהסתפקו בקטע, העדיפו לגלול או רצו להירשם מיד. אין כאן אומדן שכיחות. גם המעבר בין שני סרטונים ביוטיוב שונה מיציאה מאינסטגרם לאתר. לכן בבדיקה הבאה מתחילים בשאלה פתוחה ומאפשרים לעצור.</p>
-<p>המחקר הציבורי בוצע על תוכן שפורסם בידי אחרים. בפרויקט נעשה שימוש בכלי AI לאיתור ולסיכום מקורות, לפיתוח האבטיפוס ולבדיקת המסלולים. כל מסכי המוצר וההתכתבות נוצרו לצורך ההדגמה.</p>
-<p><a href="pilot.md">איך לבדוק את ההשערה עם צופים</a></p>
-</div>
+[Discussion about linking a Short to its original video](https://www.reddit.com/r/SmallYoutubers/comments/1n6v9j0/)
+
+### 2. The destination can be hard to recognize
+
+One viewer asked how to get from a Short to the complete video. I carried the original chat message and lesson title onto the landing screen so viewers could recognize the story.
+
+[Viewer looking for the complete video](https://www.reddit.com/r/youtube/comments/1dxehfm/)
+
+### 3. A link can be there and still go unnoticed
+
+A creator said the link was visible. In the same thread, viewers described struggling to locate the main video or ending up on a channel page. That’s why the prototype gives the next action a prominent button with a specific label.
+
+[Creator and viewer perspectives](https://www.reddit.com/r/PartneredYoutube/comments/194afy2/) · [YouTube’s related video feature](https://support.google.com/youtube/answer/14075157?hl=en)
+
+### 4. Finding the video can still mean watching the same thing twice
+
+One viewer disliked being asked to replay a story from the beginning and described a willingness to skip ahead. The same comment pushed back against artificial cliffhangers. That suggested two editorial choices. Give the short clip a useful takeaway of its own, then offer the next example at the exact point where the clip ends.
+
+[Viewer discussion about repeating familiar material](https://www.reddit.com/r/NewTubers/comments/1il6lv7/)
+
+## What this leaves open
+
+The search favored people who wanted more. It misses viewers who felt satisfied, preferred to scroll or were ready to join immediately. These comments cannot tell us how common each experience is. Following a link within YouTube also differs from leaving Instagram for a learning site. The next step is to give viewers a chance to stop before asking them to find anything.
+
+**Project credits.** This independent case study draws on public posts by others. AI tools assisted with source discovery and synthesis, prototyping and path checks. The lesson, interface and chat are fictional.
+
+[How to test the idea with viewers →](pilot.md)
