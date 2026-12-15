@@ -1,41 +1,32 @@
-[← Back to the case study](README.md)
+[← Case study](README.md)
 
-# What got in the way?
+# What made me rethink the link?
 
-I looked for people who already wanted the full video. What could still stop them from getting there?
+Running an Instagram page taught me how little a tap says about someone’s intention. I wanted to understand what happens when a viewer already wants more of a particular clip. I chose a drawing lesson because the next step is easy to recognize.
 
-I searched public Reddit discussions in English using phrases including “find the full video” and “watch the whole video.” I selected four threads about YouTube Shorts with first-person accounts of trying to continue watching. I reviewed excerpts available in search results and left out upload instructions, revenue reports and creator estimates of conversion rates.
+## What I looked at
 
-The notes below paraphrase the comments. Each one leads to a design choice.
+I used AI-assisted search to find public Reddit discussions about YouTube Shorts. Search terms included “find the full video” and “watch the whole video.” I selected four threads with first-person descriptions of trying to continue watching. I used excerpts visible in search results and left out upload instructions, revenue claims and estimates of click-through rates.
 
-### 1. The viewer may have a specific video in mind
+| What a viewer described | What it suggested for the design |
+| --- | --- |
+| [Looking for the exact video](https://www.reddit.com/r/SmallYoutubers/comments/1n6v9j0/) behind a Short | Keep the same lesson visible instead of opening a general library. |
+| [Asking how to reach the whole video](https://www.reddit.com/r/youtube/comments/1dxehfm/) | Carry the clip’s subject and illustration onto the landing page. |
+| [Having trouble finding the link](https://www.reddit.com/r/PartneredYoutube/comments/194afy2/) even though a creator thought it was visible | Label each action with its destination and time. |
+| [Wanting to skip material already seen](https://www.reddit.com/r/NewTubers/comments/1il6lv7/) | Test a direct jump to the next step and keep an option to start over. |
 
-A viewer sometimes searched for the full video behind a particular clip. That gave me a concrete task for the prototype. Could someone find the next part of the same example? Opening a different video wouldn’t answer that question.
+YouTube [allows a creator to link a related video](https://support.google.com/youtube/answer/14075157?hl=en). Finding the right video and finding the right moment within it are two separate tasks. The prototype focuses on the second one.
 
-[Discussion about linking a Short to its original video](https://www.reddit.com/r/SmallYoutubers/comments/1n6v9j0/)
+## What changed after the first design
 
-### 2. The destination can be hard to recognize
+The [first prototype](https://github.com/orenzavadi-droid/Instagram_growth_analytics/blob/df7350eb38ec74cd54b3ff308f9d95b8443e72d6/from-scroll-to-stay/walkthrough.md) used a group chat example and compared three destinations. Getting to the next example took three taps through simulated sign-up, one in the full lesson and one in a separate clip. Those counts described paths I designed. They couldn’t establish a preference.
 
-One viewer asked how to get from a Short to the complete video. I carried the original chat message and lesson title onto the landing screen so viewers could recognize the story.
+The second version holds the destination, wording and tap count constant. The team can now test one decision on one lesson. Which start point should be easiest to spot?
 
-[Viewer looking for the complete video](https://www.reddit.com/r/youtube/comments/1dxehfm/)
+## Limits
 
-### 3. A link can be there and still go unnoticed
+One comment prompted the timestamp idea. Its value is that it suggests a testable problem. It gives no estimate of how often that problem occurs. People who prefer to scroll away were unlikely to appear in this search. Moving from Instagram to a course site also differs from staying inside YouTube.
 
-A creator said the link was visible. In the same thread, viewers described struggling to locate the main video or ending up on a channel page. That’s why the prototype gives the next action a prominent button with a specific label.
+**Project credits.** AI tools assisted with source discovery, synthesis, prototyping and path checks. The drawing lesson is an original illustration of the design question. There is no client data or participant feedback on these screens.
 
-[Creator and viewer perspectives](https://www.reddit.com/r/PartneredYoutube/comments/194afy2/) · [YouTube’s related video feature](https://support.google.com/youtube/answer/14075157?hl=en)
-
-### 4. Finding the video can still mean watching the same thing twice
-
-One viewer disliked being asked to replay a story from the beginning and described a willingness to skip ahead. The same comment pushed back against artificial cliffhangers. That suggested two editorial choices. Give the short clip a useful takeaway of its own, then offer the next example at the exact point where the clip ends.
-
-[Viewer discussion about repeating familiar material](https://www.reddit.com/r/NewTubers/comments/1il6lv7/)
-
-## What this leaves open
-
-The search favored people who wanted more. It misses viewers who felt satisfied, preferred to scroll or were ready to join immediately. These comments cannot tell us how common each experience is. Following a link within YouTube also differs from leaving Instagram for a learning site. The next step is to give viewers a chance to stop before asking them to find anything.
-
-**Project credits.** This independent case study draws on public posts by others. AI tools assisted with source discovery and synthesis, prototyping and path checks. The lesson, interface and chat are fictional.
-
-[How to test the idea with viewers →](pilot.md)
+[Compare the screens →](walkthrough.md)

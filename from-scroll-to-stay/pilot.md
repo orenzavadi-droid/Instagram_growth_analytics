@@ -1,39 +1,37 @@
-[← Back to the case study](README.md)
+[← Case study](README.md)
 
-# Can viewers find the next example?
+# Can viewers pick the starting point they want?
 
-**Proposed usability session · 10 minutes**
+**Proposed pilot · Six viewers · Ten minutes each**
 
-The team needs to decide whether to lead with the full lesson at the point where the clip ends or offer shorter clips first. We’ll also check what a sign-up screen communicates before someone commits.
+The product team has one decision to make. Should the main action start the lesson at the beginning or pick up where the clip ended?
 
-### Before the session
+### Set up
 
-Recruit six adults who watch short educational videos on mobile. Include people who tend to stay in their feed and people who move on to longer lessons. Explain that participation is voluntary, no account will be created and they can stop at any point. Ask permission to take anonymous notes. No recording or personal details are needed.
+Recruit six adults who watch short tutorials on mobile, including people who draw along and others who mostly browse. Explain that participation is optional and they can stop. Ask permission to take anonymous notes. No recording or personal details are needed.
 
-Download [the prototype](https://github.com/orenzavadi-droid/Instagram_growth_analytics/raw/refs/heads/main/from-scroll-to-stay/prototype.html). Open it locally in a browser and append `?mode=pilot&v=A` to the address, replacing A with the assigned version. Pilot mode hides the explanatory panel and version controls.
+[Download the prototype](https://github.com/orenzavadi-droid/Instagram_growth_analytics/raw/refs/heads/main/from-scroll-to-stay/prototype.html). Open it locally. Append `?mode=pilot&v=A` or `?mode=pilot&v=B` to the local file address. This hides the design rationale and version controls. Randomly assign three people to each first screen. Both screens offer the same choices.
 
-Use one order per session. **ABC, ACB, BAC, BCA, CAB, CBA** give each version two first encounters. Only the first version counts for unaided task performance.
+### 1. Ask before showing the buttons
 
-### 1. Start with a real experience
+Show the illustrated outline in the prototype. Explain that it stands in for a short drawing clip. Say, “Imagine you just watched this outline being drawn. You’ve tapped through to the full lesson. What do you expect to see?”
 
-“Tell me about the last time a short video made you curious to learn more. What did you do next?”
+Write down the answer before revealing the choices. Do not mention timestamps. If the person would normally leave, capture why.
 
-### 2. Set the scene
+### 2. Observe the first choice
 
-“Imagine you just watched a clip about a group chat. Someone asked for help and got no reply. The clip explained how a general request can leave everyone waiting for someone else to answer. A second message got a response. You tapped the link in the creator’s profile. What did you expect to see?”
+Tap **View full lesson** to reveal the assigned landing screen. Ask, “What would you do now?” Allow them to stop. Note their first action and whether they need help. After they choose, ask, “Is this where you expected to land? What would you do next?”
 
-Show the first screen. Ask, “What would you do now? It’s fine to leave.” Wait. If they choose to leave, ask what influenced that choice before introducing a task.
+Compare the first choice with the intention they expressed earlier. Someone who wants context and chooses 00:00 has succeeded. Mark unclear intentions separately. Record any immediate switch and ask what prompted it.
 
-### 3. Watch what happens
+### 3. Decide what to do next
 
-“Can you find out what the second message said?” If they already found it, record that as spontaneous discovery. Note the first action, any help requested and whether they can identify the message about setting up chairs. Ask, “Where are you now? What would happen if you kept watching?”
+Show the second layout only after the first task. Use it to discuss the labels and hierarchy. The participant has already learned the task, so avoid comparing their speed across screens.
 
-Show the remaining versions to discuss expectations. Once someone knows the answer, comparing completion times across versions would be misleading.
+- **Missed context.** If people need an earlier step, try a short recap with the content editor.
+- **Unclear timestamps.** Try “Continue with the veins” alongside the time.
+- **No clear difficulty.** Test with a playable lesson before changing more screens.
 
-### 4. Decide what to change
+Six sessions can uncover usability problems. They cannot establish which design increases viewing. A later randomized test could compare the share of landing-page visitors who watch two active minutes in each version, excluding seeks and background playback. Track immediate restarts as a possible sign of missing context and check the reasons in follow-up interviews.
 
-Review the observations with the content editor and product lead. If viewers expect another short clip, make the full lesson length more prominent. If they lack context, move the start back a few seconds. If time is the barrier, try a save-for-later option.
-
-Six sessions can uncover usability problems. To assess actual viewing, run a separate randomized test with the same lesson and access rules. Compare entry at 00:00 with entry at 06:30. For each group, measure the share of all assigned visitors who watch at least two active minutes of the full lesson on their first visit. Exclude skipped time and background playback. Track sign-ups alongside viewing to detect a trade-off.
-
-[Blank observation sheet](notes.csv) · Keep completed session notes out of the public repository.
+[Blank observation sheet](notes.csv) · Keep completed notes out of this public repository.

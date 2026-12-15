@@ -1,7 +1,7 @@
 # uniqueoren Growth Ops
 
 **[From Scroll to Stay · UX research case study](from-scroll-to-stay/README.md)**  
-Where should a short clip take someone who wants to watch the rest of the lesson?
+After a short clip, should a full lesson open at the beginning or pick up where the clip ended?
 
 A lightweight analytics workflow for connecting creative performance to a simple conversion funnel for a tattoo / illustration page.
 
